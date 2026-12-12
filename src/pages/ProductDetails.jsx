@@ -1,13 +1,15 @@
 import { useParams } from "react-router-dom";
 import { products } from "../data/products.js"
+import { premiumProducts } from "../data/Premiumproducts.js";
 import { FaWhatsapp } from "react-icons/fa";
 import { useState } from "react";
+
 
 function ProductDetails() {
   const { slug } = useParams();
 
 
-  const product = products.find(
+  const product = [...products, ...premiumProducts].find(
     (item) => item.slug === slug
   );
 
