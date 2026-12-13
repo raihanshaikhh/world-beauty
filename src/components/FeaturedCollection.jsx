@@ -34,16 +34,17 @@ function FeaturedCollections() {
             <h2 className="text-3xl font-bold text-[#4B3A3A]">
               New Arrivals
             </h2>
+
           </div>
+          <Link
+            to="/premium-collection"
+            className="shrink-0 whitespace-nowrap bg-[#7d4a4a] hover:bg-[#3a2c2c] text-white px-4 py-3 md:px-5 md:py-2.5 rounded-full text-xs sm:text-sm transition-all duration-300"
+          >
+            Explore Premium
+          </Link>
 
           <div className="flex items-center gap-3">
-            {/* Premium Collection CTA */}
-            <Link
-              to="/premium-collection"
-              className="bg-[#7d4a4a] hover:bg-[#3a2c2c] text-white px-5 py-2.5 rounded-full text-sm transition-all duration-300"
-            >
-              Explore Premium
-            </Link>
+
 
             {/* Carousel Navigation */}
             <div className="hidden lg:flex items-center gap-2">
