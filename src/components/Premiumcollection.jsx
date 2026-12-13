@@ -1,7 +1,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
-import { premiumproducts } from "../data/Premiumproducts.jsx";
+import { premiumproducts } from "../data/Premiumproducts.js";
 
 function Premiumcollection() {
     return (
