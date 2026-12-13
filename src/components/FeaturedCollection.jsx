@@ -110,14 +110,12 @@ function FeaturedCollections() {
             View All Collection
           </Link>
 
-          <button
-            onClick={() =>
-              window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMsg}`, "_blank")
-            }
-            className="bg-[#D18B8B] text-white px-8 py-3 rounded-full hover:opacity-90 cursor-pointer"
-          >
-            Chat on WhatsApp
-          </button>
+          <Link
+      to="/premium-collection"
+      className="inline-block bg-[#7d4a4a] hover:bg-[#3a2c2c] text-white px-8 py-3 rounded-full transition-all duration-300"
+    >
+      Explore Premium Collection
+    </Link>
         </div>
 
       </div>
