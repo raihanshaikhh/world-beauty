@@ -121,6 +121,34 @@ function FeaturedCollections() {
         </div>
 
       </div>
+
+{/* Premium Collection CTA */}
+<section className="mt-16 mb-10">
+  <div className="relative overflow-hidden bg-[#F7E9E7] px-6 py-12 md:py-16 text-center rounded-2xl">
+
+    <span className="text-xs uppercase tracking-[0.3em] text-[#9B7370]">
+      Exclusively Curated
+    </span>
+
+    <h2 className="font-playfair text-3xl md:text-5xl text-[#342424] mt-4 mb-4">
+      Discover Our Premium Collection
+    </h2>
+
+    <p className="max-w-xl mx-auto text-sm md:text-base text-[#806E6A] mb-8">
+      Explore exclusive designs, refined details and
+      elevated modest fashion.
+    </p>
+
+    <Link
+      to="/premium-collection"
+      className="inline-block bg-[#7d4a4a] hover:bg-[#3a2c2c] text-white px-8 py-3 rounded-full transition-all duration-300"
+    >
+      Explore Premium Collection
+    </Link>
+
+  </div>
+</section>
+
     </section>
   );
 }

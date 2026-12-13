@@ -13,18 +13,19 @@ import ShippingPolicy from "./pages/ShippingPolicy.jsx";
 import PrivacyPolicy from "./pages/PrivacyPolicy.jsx";
 import ProductDetails from "./pages/ProductDetails.jsx";
 import AllProducts from "./pages/AllProducts.jsx";
+import Premiumcollection from "./components/Premiumcollection.jsx";
 
 function Home() {
   return (
     <>
-      
+
       <Hero />
       <TrustBar />
       <FeaturedCollections />
       <BrandStory />
       <BusinessWithUs />
-      
-   
+
+
     </>
   );
 }
@@ -32,7 +33,7 @@ function Home() {
 function App() {
   return (
     <BrowserRouter>
-    <Nav />
+      <Nav />
       <Routes>
 
         <Route
@@ -56,9 +57,13 @@ function App() {
           path="/products"
           element={<AllProducts />}
         />
+        <Route
+          path="/premium-collection"
+          element={<Premiumcollection />}
+        />
 
       </Routes>
-     <Footer />
+      <Footer />
     </BrowserRouter>
   );
 }
