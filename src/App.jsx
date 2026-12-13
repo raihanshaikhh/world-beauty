@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import "./App.css";
-
+import ScrollToTop from "./components/ScrollToTop.jsx";
 import Nav from "./components/Nav.jsx";
 import Hero from "./components/Hero.jsx";
 import TrustBar from "./components/Trustbar.jsx";
@@ -34,6 +34,7 @@ function App() {
   return (
     <BrowserRouter>
       <Nav />
+      <ScrollToTop />
       <Routes>
 
         <Route
