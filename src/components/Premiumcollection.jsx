@@ -1,8 +1,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
-import { premiumproducts } from "../data/Premiumproducts.js";
-
+import  premiumProducts from "../data/premiumProducts.js";
 function Premiumcollection() {
     return (
         <main className="min-h-screen bg-[#FDF8F5]">
@@ -34,14 +33,14 @@ function Premiumcollection() {
                     </h2>
 
                     <span className="text-xs md:text-sm text-[#806E6A]">
-                        {premiumproducts.length} Products
+                        {premiumProducts.length} Products
                     </span>
                 </div>
 
-                {premiumproducts.length > 0 ? (
+                {premiumProducts.length > 0 ? (
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-10 md:gap-x-7 md:gap-y-12 ">
 
-                        {premiumproducts.map((product) => (
+                        {premiumProducts.map((product) => (
                             <Link
                                 to={`/product/${product.slug}`}
                                 key={product.id}

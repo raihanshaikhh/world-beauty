@@ -5,8 +5,7 @@
   import premiummarvel from "../assets/products/premium_marvel.png";
   import tiktokblack from "../assets/products/tiktok_imp_black.png";
 
-
-export const premiumProducts = [
+const premiumProducts = [
   {
     id: 101,
     slug: "jasmine-black-abaya",
@@ -68,3 +67,4 @@ export const premiumProducts = [
     sizes: ["S", "M", "L", "XL"],
   }
 ];
+export default premiumProducts;
