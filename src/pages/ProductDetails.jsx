@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { products } from "../data/products";
-import premiumProducts from "../data/premiumProducts.js";
+import { premiumProducts } from "../data/premiumProducts.js";
 import { FaWhatsapp } from "react-icons/fa";
 
 function ProductDetails() {

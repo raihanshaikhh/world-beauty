@@ -1,7 +1,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
-import  premiumProducts from "../data/premiumProducts.js";
+import { premiumProducts } from "../data/premiumProducts.js";
 function Premiumcollection() {
     return (
         <main className="min-h-screen bg-[#FDF8F5]">
